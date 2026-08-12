@@ -1,0 +1,109 @@
+:root {
+  --bg: #E9F2FC;
+  --surface: #FFFFFF;
+  --surface-2: #DAEAFA;
+  --border: #B4D3EE;
+  --ink: #0B2038;
+  --ink-muted: #43678A;
+  --ink-faint: #7B9BB9;
+  --accent: #0D63D6;
+  --accent-ink: #FFFFFF;
+  --accent-soft: #D3E6FB;
+  --accent-soft-border: #93C0F0;
+  --ok: #1E8449;
+  --ok-soft: #DCF2E4;
+  --ok-border: #ABDEBF;
+  --error: #C21F1F;
+  --error-soft: #FBDFDD;
+  --error-border: #F0B6B2;
+  --empty: #5779A0;
+  --empty-soft: #E1EBF7;
+  --empty-border: #BFD5EC;
+  --focus: #0D63D6;
+  --shadow: 0 1px 2px rgba(11, 32, 56, 0.08), 0 6px 16px rgba(11, 32, 56, 0.08);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #061424;
+    --surface: #0D2035;
+    --surface-2: #12304C;
+    --border: #1F4E77;
+    --ink: #E6F1FC;
+    --ink-muted: #93B4D6;
+    --ink-faint: #5D82A8;
+    --accent: #4FA3FF;
+    --accent-ink: #051426;
+    --accent-soft: #133456;
+    --accent-soft-border: #21598F;
+    --ok: #5FD190;
+    --ok-soft: #133427;
+    --ok-border: #205038;
+    --error: #F28983;
+    --error-soft: #3C1E1D;
+    --error-border: #5C2E2A;
+    --empty: #86ADD6;
+    --empty-soft: #12293F;
+    --empty-border: #234A6C;
+    --focus: #6CB6FF;
+    --shadow: 0 1px 2px rgba(0, 0, 0, 0.35), 0 10px 28px rgba(0, 0, 0, 0.4);
+  }
+}
+
+:root[data-theme="dark"] {
+  --bg: #061424;
+  --surface: #0D2035;
+  --surface-2: #12304C;
+  --border: #1F4E77;
+  --ink: #E6F1FC;
+  --ink-muted: #93B4D6;
+  --ink-faint: #5D82A8;
+  --accent: #4FA3FF;
+  --accent-ink: #051426;
+  --accent-soft: #133456;
+  --accent-soft-border: #21598F;
+  --ok: #5FD190;
+  --ok-soft: #133427;
+  --ok-border: #205038;
+  --error: #F28983;
+  --error-soft: #3C1E1D;
+  --error-border: #5C2E2A;
+  --empty: #86ADD6;
+  --empty-soft: #12293F;
+  --empty-border: #234A6C;
+  --focus: #6CB6FF;
+  --shadow: 0 1px 2px rgba(0, 0, 0, 0.35), 0 10px 28px rgba(0, 0, 0, 0.4);
+}
+
+* { box-sizing: border-box; }
+
+html, body, #root { height: 100%; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-size: 15px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+.mono {
+  font-family: ui-monospace, "SF Mono", "Cascadia Code", "Roboto Mono", Consolas, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+a { color: var(--accent); }
+
+button { font-family: inherit; }
+
+:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; }
+}

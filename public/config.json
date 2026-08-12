@@ -1,0 +1,9 @@
+{
+  "instances": {
+    "ISAADemo": "/catalogue-data/ISAADemo/"
+  },
+  "defaultInstance": "ISAADemo",
+  "indexFile": "index.json",
+  "historyFile": "filtered_history.json",
+  "pollIntervalMs": 300000
+}
